@@ -1,4 +1,4 @@
-.produit{
+#produit{
    display: grid;
    grid-template-columns:  400px 400px 400px  ;
    grid-template-rows: 440px 440px    ;
@@ -8,31 +8,40 @@
 .elem h4,.boutom{
     display: flex;
     justify-content: center;
+    
 }
 .final{
     display: flex;
     justify-content: flex-end;
 }
 .elem{
-    border: 2px solid rgb(184, 128, 245);
+    border: 2px solid rgb(172, 141, 207);
     border-radius: 10px;
 }
-.center{
-    position: relative;
-    left: 50px;
+.elem:hover{
+    border: 2px solid rgb(184, 128, 245);
+    border-radius: 10px;
+    transform: translateY(-2px);
+    transform: scale(1.03);
+    transition: 0.4;
 }
-.total h3
+#produit{
+    position: relative;
+    left: 30px;
+}
+#total h3
 {
    position: relative;
    left: 33%;
-    align-items: center;
+   align-items: center;
 }
-.total #p_totale{
+#p_totale{
      position: relative;
    left: 35%;
 }
-.total{
+#total{
      background-color: beige;
+     width: 1300px;
 }
 footer{
     display: flex;
@@ -58,12 +67,37 @@ span{
     border-radius: 12px;
     width: 100px;
     height: 60px;
+    
+    /* box-shadow: 0 6px 20px black; */
 }
-/* .title{
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC4GIsPXjmGKOxm9A3cQJb5weKvyen2rq_Cg&s);
-} */
+button:hover{
+    transform: translateY(-2px);
+    transform: scale(1.03);
+    transition: 0.4;
+
+}
+a:hover{
+     transform: translateY(-2px);
+     transform: scale(1.03);
+    transition: 0.4;
+
+}
+
+.title .contenu:hover {
+    transform: translateX(1px);
+    transform: scale(1.02);
+    transition: 4; 
+}
 .title {
     font-size: 2em;
     position: relative;
-    left: 33%;
+    left: 33%; 
+}
+
+body{
+    width: 1250px;
+    height: 100%;
+}
+label{
+    font-size: 1.2em;
 }
